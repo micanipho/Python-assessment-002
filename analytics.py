@@ -16,9 +16,17 @@ def filter_sales_above_threshold(sales: list, threshold: int):
     - Return empty list if no values qualify
     - Use a loop or list comprehension
     """
-    # TODO: Write your code here
-    pass
-
+#     # TODO: Write your code here
+#     pass
+    list=[]
+    for i in list:
+       if i>threshold:
+          return i
+       else:
+          return list
+# print(filter_sales_above_threshold(([100, 250, 75, 300], 150)))
+       
+       
 
 def count_product_codes(codes: list, prefix: str):
     """
@@ -34,6 +42,13 @@ def count_product_codes(codes: list, prefix: str):
     """
     # TODO: Write your code here
     pass
+    count = 0
+    for code in codes:
+        if code.startswith(prefix):
+            count += 1
+    return count
+ 
+      
 
 
 def calculate_moving_average(numbers: list, window_size: int):
@@ -50,9 +65,12 @@ def calculate_moving_average(numbers: list, window_size: int):
     - Return the average as a float rounded to 2 decimal places
     - Return 0.0 for empty list
     """
-    # TODO: Write your code here
-    pass
-
+   #  # TODO: Write your code here
+   #  pass
+    total=sum(numbers)
+    result=total/window_size
+    return result
+# print(calculate_moving_average([10, 20, 30, 40, 50], 3))
 
 # ==========================================
 # SECTION B: DICTIONARY OPERATIONS
