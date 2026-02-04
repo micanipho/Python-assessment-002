@@ -1,5 +1,7 @@
 # Python Assessment: Collection Processing & Algorithms
 
+git config --global push.autoSetupRemote true
+
 **Time Limit:** 90 Minutes
 **Topic:** Python Lists, Dictionaries, Loops, Functions & Test Driven Development (TDD)
 
